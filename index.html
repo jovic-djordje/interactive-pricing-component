@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <title>Interactive pricing component</title>
+  </head>
+  <body>
+    <main>
+      <!-- MAIN HEADING HOLDER -->
+      <div class="cart-holder-text">
+        <h1>Simple, traffic-based pricing</h1>
+        <p>Sign-up for our 30-day trial. No credit card required.</p>
+      </div>
+      <!-- MAIN HEADING HOLDER -->
+
+      <!-- CART -->
+      <div class="cart">
+        <!-- CART WIDTH HOLDER -->
+        <div class="cart-width">
+          <!-- PRICE HOLDER -->
+          <div class="slider-holder">
+            <div class="views">100k Pageviews</div>
+            <div class="month-pay">
+              <span class="price">$16.00</span> /month
+            </div>
+
+            <!-- PRICE HOLDER -->
+
+            <!-- SLIDER -->
+            <div class="slider-line">
+              <input
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                id="myRange"
+                class="slider"
+              />
+            </div>
+            <!-- SLIDER -->
+          </div>
+          <!--TOGGLE BUTTON -->
+          <div class="toggle-holder">
+            <p>Monthly Billing</p>
+            <div class="toggle-btn">
+              <input type="checkbox" id="check" />
+              <label for="check" class="btn"></label>
+            </div>
+            <p>Yearly Billing</p>
+            <div class="discount">
+              <p class="desktop-discount">25% discount</p>
+              <p class="mobile-discount">-25%</p>
+            </div>
+          </div>
+          <!--TOGGLE BUTTON -->
+        </div>
+        <!-- CART WIDTH HOLDER -->
+
+        <span class="line"></span>
+
+        <!-- CART WIDTH HOLDER -->
+        <div class="cart-width">
+          <!-- CTA HOLDER -->
+          <div class="trial-holder">
+            <ul class="trial-pros">
+              <li>
+                <img src="images/icon-check.svg" alt="check icon" />Unlimited
+                websites
+              </li>
+              <li>
+                <img src="images/icon-check.svg" alt="check icon" />100% data
+                ownership
+              </li>
+              <li>
+                <img src="images/icon-check.svg" alt="check icon" />Email
+                reports
+              </li>
+            </ul>
+
+            <button class="cta">Start my trial</button>
+          </div>
+          <!-- CTA HOLDER -->
+        </div>
+        <!-- CART WIDTH HOLDER -->
+      </div>
+      <!-- CART -->
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
